@@ -24,4 +24,4 @@ This project demonstrates data modeling, schema creation, data loading, analytic
 4. Explore business insights:
    Run `sql/04_business_insights.sql`
 
-This project is ideal for SQL practice, portfolio demonstration, and interview preparation.
+
