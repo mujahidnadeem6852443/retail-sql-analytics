@@ -1,0 +1,13 @@
+table,customer_id,customer_name,city,product_id,product_name,category,price,order_id,quantity,order_date
+customers,1,Alice,San Francisco,,,,,,,
+customers,2,Bob,Los Angeles,,,,,,,
+customers,3,Charlie,New York,,,,,,,
+products,,, ,1,Laptop,Electronics,1200,,,
+products,,, ,2,Headphones,Electronics,150,,,
+products,,, ,3,Chair,Furniture,300,,,
+products,,, ,4,Desk,Furniture,450,,,
+orders,1,Alice,San Francisco,1,Laptop,Electronics,1200,1,1,2025-01-01
+orders,1,Alice,San Francisco,2,Headphones,Electronics,150,2,2,2025-01-02
+orders,2,Bob,Los Angeles,3,Chair,Furniture,300,3,1,2025-01-05
+orders,2,Bob,Los Angeles,4,Desk,Furniture,450,4,1,2025-01-06
+orders,3,Charlie,New York,1,Laptop,Electronics,1200,5,1,2025-01-10
